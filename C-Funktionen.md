@@ -1,0 +1,1 @@
+(Hier kommt die Erklärung zu den selbstgeschriebenen Funktionen rein)
