@@ -14,17 +14,17 @@ Es wird der S_key zum passenden Namen zurückgegeben.
 
 ### Parameter
 
-Der Parameter ist der Name des Servers. Dieser ist Maximal 20 Zeichen groß.
+Der Parameter ist der Name des Dienstes. Dieser ist Maximal 20 Zeichen groß.
 
 ### Rückgabe
 
 Es wird der D_key zum passenden Namen zurückgegeben.
 
-## getMeldung(var varchar(20))
+## getMeldung(var text)
 
 ### Parameter
 
-Der Parameter ist der Name des Servers. Dieser ist Maximal 20 Zeichen groß.
+Der Parameter ist die Meldung (Text). Dieser ist Maximal 20 Zeichen groß.
 
 ### Rückgabe
 
